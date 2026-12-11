@@ -20,6 +20,7 @@ body{
 .main h2{
   font-weight: bold;
   font-size: 29pt;
+  animation:click1 5s ease-in-out 0s 5 reverse;
 }
 .screen{
   background-color: #ffff;
@@ -27,7 +28,7 @@ body{
 }
 .screen p{
   font-weight: bold;
-  font-size: 27pt;
+  font-size: 30pt;
 }
 .buttons{
   display: flex;
@@ -48,4 +49,17 @@ body{
 button:hover{
   cursor: pointer;
   background-color: green;
+}
+@keyframes click1{
+  0%{
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  20%{
+    transform: translateX(10px);
+  }
+  100%{
+    opacity: 1;
+    transform: translate(0);
+  }
 }
